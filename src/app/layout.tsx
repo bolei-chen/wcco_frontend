@@ -1,9 +1,11 @@
 import React, { type ReactNode } from "react";
 import type { Metadata } from "next";
+import "../styles/globals.css";
 
 export const metadata: Metadata = {
-  title: "WCCO Homepage",
-  description: "Prototype homepage",
+  title: "WCCO",
+  description:
+    "World Historic and Cultural Canal Cities Cooperation Organization (WCCO) · 世界运河历史文化城市合作组织 · 世界运河组织专家智库",
 };
 
 export default function RootLayout({
@@ -13,7 +15,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="zh-CN">
-      <body>{children}</body>
+      <body className="app-body">{children}</body>
     </html>
   );
 }
